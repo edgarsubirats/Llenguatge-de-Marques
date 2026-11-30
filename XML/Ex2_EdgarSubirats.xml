@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DevAppMobile>
+    <Front_end>
+        <nom>Dev1</nom>
+        <Mobile>
+            <nom>Fe1</nom>
+        </Mobile>
+            <Persona>
+                <DNI>12345678A</DNI>
+                <nom>John Doe</nom>
+                <email>hola@example.com</email>
+                <telefon>123456789</telefon>
+            </Persona>
+        <Web>
+            <nom>Fe2</nom>
+        </Web>
+            <Persona>
+                <DNI>87654321B</DNI>
+                <nom>Jane Smith</nom>
+                <email>123456@example.com</email>
+                <telefon>987654321</telefon>
+            </Persona>
+    </Front_end>
+    <Backend>
+        <nom>Dev2</nom>
+            <Java>be1</Java>
+                <Persona>
+                    <DNI>11223344C</DNI>
+                    <nom>Mike Johnson</nom>
+                    <email>123@example.com</email>
+                    <telefon>555123456</telefon>
+                </Persona>
+    </Backend>
