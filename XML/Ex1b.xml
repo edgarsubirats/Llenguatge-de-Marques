@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pelis>
-    <autor>barto</autor>
     <peli>
         <titol>Amb faldes i a lo loco</titol>
         <director>Billy Wilder</director>
+        <autor>barto</autor>
     </peli>
     <peli>
         <titol>Sopa de goig</titol>
