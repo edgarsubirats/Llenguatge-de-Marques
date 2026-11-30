@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mitjansDeTransport>
+  <bicicleta>   
+    <velocitat>100km/h</velocitat>
+  </bicicleta>
+  <patinet>
+    <velocitat>50 km/h</velocitat>
+  </patinet>
+</mitjansDeTransport>
